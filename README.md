@@ -17,3 +17,5 @@ Este projeto foi desenvolvido com o objetivo de **fornecer um ambiente simples e
 ## 🌐 Acesse o site
 
 👉 [**Link do site**](https://guilhermellau.github.io/CtrlPlayAula16/)
+
+    https://guilhermellau.github.io/CtrlPlayAula16/
